@@ -24,20 +24,20 @@ module CommerceKitReleaseContract
 
   DEFAULT_CONTRACT = Contract.new(
     repository: "commercekit-tools/cli",
-    version: "0.1.0-preview.2",
-    tag: "cli-v0.1.0-preview.2",
-    build_id: "bceb04d3246ba74ce96bae27f5407862a11e04eb",
+    version: "0.1.0-preview.3",
+    tag: "cli-v0.1.0-preview.3",
+    build_id: "2d4e019938e13dddc3e1013c4dc6e4c6ab5e9d1c",
     archive_sha256: {
-      "darwin-arm64" => "264c476c3a6ae0174ec2659f1e1c90b30b0942b78ae2a1e2e970465ec0b1c6eb",
-      "darwin-x64" => "afa2a6c9dc1cb7c43570929ee0faf679065ee3cf259fe606ff502fe41e037407",
-      "linux-arm64" => "e96da85d977c987a7ae03d5260cb7f1171855bee142fe74e150df28870d79999",
-      "linux-x64" => "623c0c9cc803e2c11ea9a4aa12a0dc37cf7ba0d73403b48f395d1cd0f6bf245a",
-      "windows-arm64" => "c3a0d839349ba47d6b094c4e9cc0e79dd546dcaf3bdf477c8ed9338d0c80daa3",
-      "windows-x64" => "0555b7c3d967233173434b7d51dc5a1cc7f791c23419f8eccea8e086406215b9",
+      "darwin-arm64" => "c373d41d6632824edf4d0f8bd9af2331447d42c0193dee46003038e527b18c92",
+      "darwin-x64" => "3ddd18a9f5d3b9bb6c006da8a26e8d8a8a837129bff25322127b317b9c49aabd",
+      "linux-arm64" => "9fc60ee13e2be606e9717961c0497e4c66e38f3b076f1b14d37a23701c5215fe",
+      "linux-x64" => "871d51494f79d9878a8764884a788754b5b5963b867bf88e376da250d1c28c7c",
+      "windows-arm64" => "cdbb3469eae1b542050a0e07186586387a1baa3318125276d0c8ec72c2ed517e",
+      "windows-x64" => "29da522e474f7b0b3c84cf4afb57452e4d1e40912655856cc22912dbb611a319",
     }.freeze,
     release_asset_sha256: {
-      "release-manifest.json" => "0c59f5380bf1b715ea3093a8a7ceb2d525d004f6dabcd887a2efc7d589ad96b3",
-      "SHA256SUMS" => "20ccb0f94c8398c9a0984eb96f22d982282cb86eca8090c4fd176f412df8891c",
+      "release-manifest.json" => "9e10966f5bb6d70cc34edcdd31e904b3903e18a3a2716dd1f25254f1e1707f73",
+      "SHA256SUMS" => "76e98a60eab770c13882d9f34c8fa2650962e03f91191bd9a7350d7a29ed308a",
     }.freeze,
   ).freeze
 
