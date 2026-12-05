@@ -71,8 +71,8 @@ brew update
 brew upgrade commercekit
 ```
 
-The `0.1.0-preview.1` to `0.1.0-preview.2` update was verified with this normal
-Homebrew upgrade path.
+The `0.1.0-preview.1` to `0.1.0-preview.2` and `0.1.0-preview.2` to
+`0.1.0-preview.3` updates were verified with this normal Homebrew upgrade path.
 
 ## Uninstall
 
